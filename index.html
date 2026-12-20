@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova Journal</title>
+
+<style>
+:root{
+--bg:#0f172a;
+--card:rgba(255,255,255,.06);
+--border:rgba(255,255,255,.12);
+--text:#f8fafc;
+--muted:#94a3b8;
+--accent:#38bdf8;
+--accent2:#818cf8;
+--radius:18px;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Inter,Segoe UI,Arial,sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:
+radial-gradient(circle at top,#1e293b,#0f172a 60%);
+color:var(--text);
+}
+
+.container{
+width:min(1120px,92%);
+margin:auto;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:24px 0;
+position:sticky;
+top:0;
+backdrop-filter:blur(15px);
+background:rgba(15,23,42,.75);
+z-index:100;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+letter-spacing:1px;
+}
+
+.logo span{
+color:var(--accent);
+}
+
+.menu{
+display:flex;
+gap:28px;
+}
+
+.menu a{
+text-decoration:none;
+color:#fff;
+transition:.3s;
+}
+
+.menu a:hover{
+color:var(--accent);
+}
+
+.hero{
+padding:90px 0;
+text-align:center;
+}
+
+.hero h1{
+font-size:clamp(40px,8vw,72px);
+line-height:1.1;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+color:var(--muted);
+font-size:18px;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:14px 32px;
+border-radius:50px;
+text-decoration:none;
+background:linear-gradient(90deg,var(--accent),var(--accent2));
+color:white;
+font-weight:bold;
+transition:.35s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+.section{
+padding:70px 0;
+}
+
+.title{
+font-size:34px;
+margin-bottom:35px;
+}
+
+.featured{
+display:grid;
+grid-template-columns:1.3fr 1fr;
+gap:30px;
+}
+
+.card{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:var(--radius);
+overflow:hidden;
+backdrop-filter:blur(12px);
+transition:.35s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.cover{
+height:260px;
+background:linear-gradient(135deg,#0ea5e9,#6366f1);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:70px;
+}
+
+.content{
+padding:28px;
+}
+
+.tag{
+display:inline-block;
+padding:6px 12px;
+border-radius:30px;
+background:#1d4ed8;
+font-size:12px;
+margin-bottom:16px;
+}
+
+.meta{
+font-size:13px;
+color:var(--muted);
+margin:15px 0;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:24px;
+}
+
+.smallCover{
+height:170px;
+background:linear-gradient(135deg,#06b6d4,#3b82f6);
+}
+
+.sidebar{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:30px;
+margin-top:50px;
+}
+
+.panel{
+background:var(--card);
+padding:30px;
+border-radius:var(--radius);
+border:1px solid var(--border);
+}
+
+.panel h3{
+margin-bottom:18px;
+}
+
+.list{
+list-style:none;
+}
+
+.list li{
+padding:10px 0;
+color:var(--muted);
+border-bottom:1px solid rgba(255,255,255,.06);
+}
+
+input{
+width:100%;
+padding:14px;
+border:none;
+border-radius:10px;
+margin:15px 0;
+background:#1e293b;
+color:white;
+}
+
+button{
+padding:14px 20px;
+width:100%;
+background:linear-gradient(90deg,#0ea5e9,#6366f1);
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+footer{
+padding:50px 0;
+text-align:center;
+color:var(--muted);
+border-top:1px solid rgba(255,255,255,.08);
+margin-top:80px;
+}
+
+@media(max-width:900px){
+
+.featured{
+grid-template-columns:1fr;
+}
+
+.sidebar{
+grid-template-columns:1fr;
+}
+
+.menu{
+display:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">Nova<span>.</span></div>
+
+<div class="menu">
+<a href="#">Home</a>
+<a href="#">Articles</a>
+<a href="#">Technology</a>
+<a href="#">Design</a>
+<a href="#">About</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<h1>Thoughts.<br>Stories.<br>Innovation.</h1>
+
+<p>
+A modern journal for developers, designers and curious minds.
+Explore technology, creativity and the future of digital experiences.
+</p>
+
+<a href="#" class="btn">Explore Articles</a>
+
+</section>
+
+<section class="section">
+
+<h2 class="title">Featured Story</h2>
+
+<div class="featured">
+
+<div class="card">
+
+<div class="cover">🚀</div>
+
+<div class="content">
+
+<span class="tag">Technology</span>
+
+<h2>Building Beautiful Products with Simplicity</h2>
+
+<div class="meta">
+July 2026 • 8 min read
+</div>
+
+<p>
+Great products are rarely created by adding more features.
+Instead, they emerge from thoughtful design, careful engineering,
+and relentless focus on user experience.
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="content">
+
+<h3>Editor's Note</h3>
+
+<p style="margin-top:15px;color:var(--muted);">
+Welcome to Nova Journal, where technology meets creativity.
+Every week we publish articles about web development,
+AI, design systems and productivity.
+</p>
+
+<hr style="margin:25px 0;border-color:rgba(255,255,255,.08);">
+
+<h3>Trending Topics</h3>
+
+<div class="meta">AI</div>
+<div class="meta">JavaScript</div>
+<div class="meta">CSS</div>
+<div class="meta">Product Design</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="title">Latest Articles</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<div class="smallCover"></div>
+
+<div class="content">
+
+<span class="tag">Design</span>
+
+<h3>Minimal Interfaces That Feel Premium</h3>
+
+<div class="meta">5 min read</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="smallCover"></div>
+
+<div class="content">
+
+<span class="tag">Development</span>
+
+<h3>Why Modern CSS Is More Powerful Than Ever</h3>
+
+<div class="meta">6 min read</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="smallCover"></div>
+
+<div class="content">
+
+<span class="tag">AI</span>
+
+<h3>How Artificial Intelligence Changes Creativity</h3>
+
+<div class="meta">7 min read</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="sidebar">
+
+<div class="panel">
+
+<h3>About the Author</h3>
+
+<p style="color:var(--muted);line-height:1.8;">
+Hi, I'm Alex — a software engineer passionate about
+building modern web experiences, exploring artificial
+intelligence, and sharing practical insights for developers.
+</p>
+
+</div>
+
+<div class="panel">
+
+<h3>Newsletter</h3>
+
+<input placeholder="Your email">
+
+<button>Subscribe</button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Nova Journal</h3>
+
+<p style="margin-top:15px;">
+Crafted with HTML & CSS • Designed for curious minds.
+</p>
+
+<p style="margin-top:10px;">
+© 2026 Nova Journal. All rights reserved.
+</p>
+
+</footer>
+
+</div>
+
+</body>
+</html>
